@@ -5,7 +5,7 @@ Eu só uso quando meu codespaces da conta principal acaba ou eu quero fazer algo
 <div align="center">
   <h3>Toma aí as linguagens dos meus míseros 3 repositórios</h3>
   
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarah83644&theme=default&show_icons=true&hide_border=true&layout=compact" alt="sarah83644's GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=sarah83644&layout=compact&langs_count=6&theme=dark_github" /> 
 
 ### [E clica aqui pra ver minha conta principal, tem mais coisas lá :)](https://github.com/sarahbeatriz0205)
 
